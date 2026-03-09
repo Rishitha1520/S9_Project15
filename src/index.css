@@ -1,0 +1,91 @@
+:root {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Force a clean, professional background */
+  color-scheme: light; 
+  color: #212529;
+  background-color: #f4f7f6; /* Soft grey-blue background */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  /* Removed display: flex and place-items: center 
+     so content starts from the top, not the middle */
+}
+
+#root {
+  width: 100%;
+}
+
+/* Smooth Transitions for Bootstrap Buttons */
+.btn {
+  transition: all 0.2s ease-in-out !important;
+  border-radius: 8px !important;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* Custom Card Elevators */
+.card {
+  border: none !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-radius: 12px !important;
+}
+
+/* Animations for page transitions */
+.fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Update your .login-page or body style */
+.login-page {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Modern Mesh Gradient Background */
+  background-color: #f8f9fa;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(25, 135, 84, 0.1) 0px, transparent 50%),
+    radial-gradient(at 50% 0%, rgba(100, 108, 255, 0.1) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(255, 100, 100, 0.05) 0px, transparent 50%);
+  
+  /* Subtle animation to make the background feel alive */
+  background-size: 200% 200%;
+  animation: meshGradient 15s ease infinite;
+}
+
+@keyframes meshGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Optional: Add a "Glass" effect to your card to blend with the new bg */
+.login-card {
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1) !important;
+}
